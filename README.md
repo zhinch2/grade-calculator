@@ -5,7 +5,7 @@ A simple grade calculator made using Python.
 
 ## How to use
 1. Clone the repository using `git clone https://github.com/zhinch2/grade-calculator.git`.
-2. Run the `grade_calculator.py` file.
+2. Run the `Grade_Calculator.py` file.
 
 ## Contributing
 Please make changes and contribute towards this project. The goal is to make a simple command-line tool for students to calculate their grades (and more). It has a long way to go.
