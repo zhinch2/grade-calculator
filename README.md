@@ -11,12 +11,19 @@ Before running the grade calculator python script, you **must have Python 3.14 o
 
 ## How to use
 ### Method 1: git clone
-1. Navigate into your desired folder using `cd`.
-2. Clone the repository using `git clone https://github.com/zhinch2/grade-calculator.git`.
-3. Run the `Grade_Calculator.py` file.
+1. Open the terminal and navigate into your desired folder using `cd`.
+2. Clone the repository using
+
+   ```
+   git clone https://github.com/zhinch2/grade-calculator.git
+   ```
+4. Run the `Grade_Calculator.py` file.
+
+> [!IMPORTANT]
+> You must already have [git](https://git-scm.com/) installed to use git clone. If not, use method 2.
 
 ### Method 2: latest release
-1. Go the [latest release](https://github.com/zhinch2/grade-calculator/releases/latest).
+1. Go the [latest release](https://github.com/zhinch2/grade-calculator/releases/latest) page.
 2. Download and run the `Grade_Calculator.py` file.
 
 ## Troubleshooting
