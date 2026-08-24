@@ -1,5 +1,5 @@
 # Grade Calculator
-A simple grade calculator made using Python.
+A simple grade calculator for students, written in Python.
 
 <img src="https://github.com/zhinch2/grade-calculator/blob/main/example-image" alt="example-image" width="600">
 
