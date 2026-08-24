@@ -1,7 +1,7 @@
 # Grade Calculator
 A simple grade calculator made using Python.
 
-![example-image](https://github.com/zhinch2/grade-calculator/blob/main/example-image)
+<img src="https://github.com/zhinch2/grade-calculator/blob/main/example-image" alt="example-image" width="600">
 
 ## How to use
 1. Clone the repository using `git clone https://github.com/zhinch2/grade-calculator.git`.
