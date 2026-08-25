@@ -1,7 +1,4 @@
-# Grade Calculator
-A simple grade calculator for students, written in Python.
-
-<img src="https://github.com/zhinch2/grade-calculator/blob/main/example-image" alt="example-image" width="600">
+<img src="https://github.com/zhinch2/grade-calculator/blob/main/Banner.svg" alt="banner" width="1000">
 
 ## Prerequisites
 Before running the grade calculator python script, you **must have Python 3.0 or later** installed.
